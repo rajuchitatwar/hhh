@@ -1,0 +1,16 @@
+   * { background-color: rgb(188, 173, 173);}
+    h1{text-decoration: black;
+    text-align: center;
+font-style: initial;   
+font-size: 100px; 
+text-decoration: underline;}
+
+    #d {font-size: xx-large;
+        font-style: italic;
+        border: 2px  solid #333;
+
+
+
+    }
+    .c{font-size: x-large;
+    font-style: italic;}
